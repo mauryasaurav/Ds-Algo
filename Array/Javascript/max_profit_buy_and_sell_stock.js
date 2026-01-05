@@ -16,4 +16,4 @@ const maxProfit = (arr) => {
     return maxMargin
 }
 
-console.log(maxProfit([7, 1, 5, 3, 6, 4]))
+console.log(maxProfit([7, 1, 5, 3, 8, 4]))
