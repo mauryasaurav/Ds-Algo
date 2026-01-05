@@ -19,12 +19,12 @@ var removeElement = function (nums, val) {
         if (nums[i] == val) {
             continue;
         }
-        nums[newLen] = nums[i];
+        // nums[newLen] = nums[i];
         newLen++;
     }
     return newLen;
 };
 
-const array = [1, 2, 3, 3, 5, 3, 8]
+const array = [1, 2, 3, 3, 5, 3, 8, 8]
 
 console.log(removeElement(array, 8))

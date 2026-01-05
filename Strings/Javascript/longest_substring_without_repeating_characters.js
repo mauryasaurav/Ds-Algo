@@ -1,4 +1,4 @@
-var lengthOfLongestSubstring = function(string) {
+var lengthOfLongestSubstring = (string) =>{
     if(string.length <= 1) return string.length;
     
     const seen = new Map();
