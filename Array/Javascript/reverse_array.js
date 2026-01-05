@@ -1,10 +1,11 @@
 const reverseArray = (arr) => {
-    let reverseArray = []
-    for (let i = arr.length - 1; i >= 0; i--) {
-        reverseArray.push(arr[i])
+    for (let i = 0; i < arr.length / 2; i++) {
+        let currentElement = arr[i]
+        arr[i] = arr[arr.length - 1 - i]
+        arr[arr.length - 1 - i] = currentElement
     }
-    return reverseArray
+    return arr
 }
 
-const array = [1, 2, 3, 4, 5, 7]
+const array = [1, 2, 3, 4, 5, 7,9]
 console.log(reverseArray(array))
